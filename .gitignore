@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.o
+*.out
+frames/
+.vscode/
+build/
